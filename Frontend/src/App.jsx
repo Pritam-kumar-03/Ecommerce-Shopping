@@ -1,8 +1,9 @@
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Banner from "./components/Banner";
 import Category from "./components/Category";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
-import Hero from "./components/hero";
+import Hero from "./components/Hero";
 import Insta from "./components/Insta";
 import Productsgrid from "./components/Productsgrid";
 import Reviews from "./components/Reviews";
@@ -22,6 +23,7 @@ function App() {
    <Reviews />
    <Insta />
    <Footer />
+   <SpeedInsights />
     </>
   );
 }
